@@ -1,0 +1,7 @@
+encoding,p,days,p_valid,p_opt,share,penalty_exact_days
+action_safe,0,46,0.00195,0.00002,-0.01611,46
+action_safe,1,46,0.00268,0.00002,-0.02171,46
+action_safe,2,46,0.00609,0.00005,-0.05038,46
+action_safe,3,46,0.00633,0.00004,-0.05376,46
+action_safe,4,46,0.00838,0.00006,-0.06989,46
+action_safe,5,46,0.01171,0.00008,-0.10099,46

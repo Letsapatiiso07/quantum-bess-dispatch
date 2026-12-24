@@ -1,0 +1,7 @@
+encoding,p,days,p_valid,p_opt,share,penalty_exact_days
+action_tight,0,46,0.00195,0.00002,-0.01611,46
+action_tight,1,46,0.00278,0.00002,-0.02294,46
+action_tight,2,46,0.00606,0.00005,-0.04983,46
+action_tight,3,46,0.00627,0.00004,-0.05315,46
+action_tight,4,46,0.00922,0.00008,-0.07586,46
+action_tight,5,46,0.01306,0.00009,-0.11179,46

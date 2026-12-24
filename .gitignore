@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Elexon prices (about 2 MB): python -m qbess.data downloads them again
+data/
+# Run logs
+results/log_*.txt
